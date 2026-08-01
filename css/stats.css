@@ -1,0 +1,303 @@
+/* ===================================
+   PAGE 3
+=================================== */
+
+#page3{
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:var(--bg);
+
+}
+
+/* ===================================
+   GRID
+=================================== */
+
+.stats-grid{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    linear-gradient(rgba(139,92,246,.08) 1px, transparent 1px),
+
+    linear-gradient(90deg, rgba(139,92,246,.08) 1px, transparent 1px);
+
+    background-size:45px 45px;
+
+    opacity:.5;
+
+}
+
+/* ===================================
+   WINDOW
+=================================== */
+
+.analysis-window{
+
+    width:850px;
+
+    max-width:90%;
+
+    background:var(--card);
+
+    border:1px solid rgba(139,92,246,.35);
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+        0 0 30px rgba(139,92,246,.22),
+
+        0 0 80px rgba(139,92,246,.10);
+
+    z-index:10;
+
+}
+
+/* ===================================
+   TOP BAR
+=================================== */
+
+.analysis-top{
+
+    height:55px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 25px;
+
+    background:var(--card2);
+
+}
+
+.analysis-top p{
+
+    font-family:'Orbitron',sans-serif;
+
+    letter-spacing:2px;
+
+    color:#d9d9ff;
+
+}
+
+/* ===================================
+   BODY
+=================================== */
+
+.analysis-body{
+
+    padding:50px;
+
+}
+
+.analysis-title{
+
+    text-align:center;
+
+    font-size:30px;
+
+    margin-bottom:45px;
+
+}
+
+/* ===================================
+   STATS
+=================================== */
+
+.stats{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+
+}
+
+.stat{
+
+    display:grid;
+
+    grid-template-columns:150px 1fr 80px;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.stat span{
+
+    font-size:18px;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:12px;
+
+    background:#23232D;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        var(--purple),
+        var(--purple-light)
+    );
+
+    transition:1s ease;
+
+}
+
+/* ===================================
+   SPECIAL VALUES
+=================================== */
+
+.infinite{
+
+    color:var(--green);
+
+    font-weight:700;
+
+    font-size:24px;
+
+}
+
+.chaos{
+
+    color:#FF8080;
+
+    font-weight:700;
+
+}
+
+/* ===================================
+   OVERALL
+=================================== */
+
+.overall{
+
+    margin-top:50px;
+
+    text-align:center;
+
+}
+
+.overall h2{
+
+    color:#FFD966;
+
+    font-size:42px;
+
+}
+
+.overall p{
+
+    margin-top:15px;
+
+    color:var(--green);
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+}
+
+/* ===================================
+   BUTTON
+=================================== */
+
+#letterBtn{
+
+    display:block;
+
+    margin:45px auto 0;
+
+    padding:16px 42px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:var(--purple);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 0 20px rgba(139,92,246,.35);
+
+}
+
+#letterBtn:hover{
+
+    transform:translateY(-3px);
+
+    background:#9F6FFF;
+
+}
+
+@keyframes pulseChaos{
+
+    0%{
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        opacity:.35;
+
+    }
+
+    100%{
+
+        opacity:1;
+
+    }
+
+}
+
+.chaos{
+
+    color:#FF8080;
+
+    font-weight:700;
+
+    animation:pulseChaos 1s infinite;
+
+}

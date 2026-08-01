@@ -1,0 +1,207 @@
+/* ===================================
+PAGE 5
+=================================== */
+
+#page5{
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:var(--bg);
+
+}
+
+/* GRID */
+
+.ending-grid{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    linear-gradient(rgba(139,92,246,.08) 1px, transparent 1px),
+
+    linear-gradient(90deg, rgba(139,92,246,.08) 1px, transparent 1px);
+
+    background-size:45px 45px;
+
+    opacity:.5;
+
+}
+
+/* WINDOW */
+
+.ending-window{
+
+    width:760px;
+
+    max-width:90%;
+
+    background:var(--card);
+
+    border:1px solid rgba(139,92,246,.35);
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 0 30px rgba(139,92,246,.22),
+
+    0 0 80px rgba(139,92,246,.10);
+
+}
+
+/* TOP */
+
+.ending-top{
+
+    height:55px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 25px;
+
+    background:var(--card2);
+
+}
+
+.ending-top p{
+
+    font-family:'Orbitron',sans-serif;
+
+    letter-spacing:2px;
+
+    color:#d9d9ff;
+
+}
+
+/* BODY */
+
+.ending-body{
+
+    padding:60px;
+
+    text-align:center;
+
+}
+
+.success-icon{
+
+    font-size:85px;
+
+    color:var(--green);
+
+}
+
+.ending-body h1{
+
+    margin-top:20px;
+
+    font-size:42px;
+
+}
+
+.ending-body h2{
+
+    margin-top:15px;
+
+    color:var(--green);
+
+    font-size:24px;
+
+}
+
+.achievement{
+
+    margin-top:45px;
+
+    color:#FFD966;
+
+    font-size:22px;
+
+}
+
+.achievement-title{
+
+    margin-top:18px;
+
+    font-size:36px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+.ending-text{
+
+    margin-top:35px;
+
+    color:var(--grey);
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+#replayBtn{
+
+    margin-top:45px;
+
+    padding:16px 42px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:var(--purple);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#replayBtn:hover{
+
+    transform:translateY(-3px);
+
+    background:#9F6FFF;
+
+}
+
+/* ===================================
+   INITIAL HIDDEN STATE
+=================================== */
+
+#successIcon,
+#endingTitle,
+#endingStatus,
+#achievement,
+#achievementTitle,
+#endingText,
+#replayBtn{
+
+    opacity:0;
+
+    transition:.6s ease;
+
+}
